@@ -1,0 +1,12 @@
+{
+  "name": "boy-with-no-leaves",
+  "private": true,
+  "description": "A vertical 3D animated short built with Three.js and rendered frame by frame",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --outfile=bundle.js --log-level=warning",
+    "stills": "npm run build && node render.cjs stills 405 720 30 0.72 0 x",
+    "frames": "npm run build && node render.cjs frames 1080 1920 30 0 0 x"
+  },
+  "dependencies": { "three": "0.170.0" },
+  "devDependencies": { "esbuild": "0.24.0", "playwright": "^1.47.0" }
+}
